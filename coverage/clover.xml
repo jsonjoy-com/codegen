@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1754064279591" clover="3.2.0">
+  <project timestamp="1754064279591" name="All files">
+    <metrics statements="69" coveredstatements="34" conditionals="15" coveredconditionals="5" methods="27" coveredmethods="14" elements="111" coveredelements="53" complexity="0" loc="69" ncloc="69" packages="1" files="3" classes="3"/>
+    <file name="Codegen.ts" path="/home/runner/work/codegen/codegen/src/Codegen.ts">
+      <metrics statements="64" coveredstatements="29" conditionals="15" coveredconditionals="5" methods="25" coveredmethods="12"/>
+      <line num="1" count="1" type="stmt"/>
+      <line num="7" count="1" type="stmt"/>
+      <line num="8" count="4" type="stmt"/>
+      <line num="83" count="1" type="stmt"/>
+      <line num="88" count="1" type="stmt"/>
+      <line num="94" count="1" type="stmt"/>
+      <line num="99" count="0" type="stmt"/>
+      <line num="103" count="1" type="stmt"/>
+      <line num="110" count="2" type="stmt"/>
+      <line num="114" count="0" type="stmt"/>
+      <line num="115" count="0" type="cond" truecount="0" falsecount="2"/>
+      <line num="116" count="0" type="stmt"/>
+      <line num="117" count="0" type="stmt"/>
+      <line num="121" count="0" type="stmt"/>
+      <line num="122" count="0" type="stmt"/>
+      <line num="123" count="0" type="cond" truecount="0" falsecount="1"/>
+      <line num="124" count="0" type="stmt"/>
+      <line num="125" count="0" type="stmt"/>
+      <line num="127" count="0" type="stmt"/>
+      <line num="131" count="0" type="stmt"/>
+      <line num="132" count="0" type="stmt"/>
+      <line num="133" count="0" type="stmt"/>
+      <line num="137" count="0" type="stmt"/>
+      <line num="138" count="0" type="stmt"/>
+      <line num="139" count="0" type="stmt"/>
+      <line num="147" count="0" type="stmt"/>
+      <line num="148" count="0" type="stmt"/>
+      <line num="149" count="0" type="stmt"/>
+      <line num="150" count="0" type="stmt"/>
+      <line num="151" count="0" type="cond" truecount="0" falsecount="1"/>
+      <line num="152" count="0" type="stmt"/>
+      <line num="154" count="0" type="cond" truecount="0" falsecount="1"/>
+      <line num="155" count="0" type="stmt"/>
+      <line num="156" count="0" type="stmt"/>
+      <line num="157" count="0" type="stmt"/>
+      <line num="159" count="0" type="stmt"/>
+      <line num="163" count="0" type="stmt"/>
+      <line num="174" count="1" type="stmt"/>
+      <line num="194" count="0" type="stmt"/>
+      <line num="197" count="0" type="stmt"/>
+      <line num="201" count="1" type="stmt"/>
+      <line num="202" count="1" type="stmt"/>
+      <line num="216" count="1" type="stmt"/>
+      <line num="217" count="1" type="stmt"/>
+      <line num="218" count="1" type="stmt"/>
+      <line num="226" count="0" type="stmt"/>
+      <line num="229" count="1" type="stmt"/>
+      <line num="239" count="0" type="cond" truecount="0" falsecount="1"/>
+      <line num="240" count="0" type="stmt"/>
+      <line num="241" count="0" type="stmt"/>
+      <line num="245" count="1" type="stmt"/>
+      <line num="246" count="1" type="stmt"/>
+      <line num="260" count="2" type="stmt"/>
+      <line num="261" count="2" type="stmt"/>
+      <line num="262" count="2" type="stmt"/>
+      <line num="270" count="2" type="stmt"/>
+      <line num="283" count="2" type="stmt"/>
+      <line num="284" count="2" type="stmt"/>
+      <line num="285" count="2" type="stmt"/>
+      <line num="286" count="4" type="stmt"/>
+      <line num="289" count="6" type="stmt"/>
+      <line num="293" count="2" type="stmt"/>
+      <line num="305" count="1" type="stmt"/>
+      <line num="306" count="1" type="stmt"/>
+    </file>
+    <file name="compile.ts" path="/home/runner/work/codegen/codegen/src/compile.ts">
+      <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+      <line num="5" count="1" type="stmt"/>
+      <line num="7" count="1" type="stmt"/>
+    </file>
+    <file name="index.ts" path="/home/runner/work/codegen/codegen/src/index.ts">
+      <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <line num="1" count="1" type="stmt"/>
+      <line num="2" count="1" type="stmt"/>
+      <line num="3" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
