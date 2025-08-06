@@ -1,4 +1,4 @@
-import {compileClosure} from '.';
+import {compileClosure} from './compile';
 import type {JavaScriptLinked} from './types';
 
 /**
