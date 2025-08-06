@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1754064279591" clover="3.2.0">
-  <project timestamp="1754064279591" name="All files">
+<coverage generated="1754473345532" clover="3.2.0">
+  <project timestamp="1754473345532" name="All files">
     <metrics statements="69" coveredstatements="34" conditionals="15" coveredconditionals="5" methods="27" coveredmethods="14" elements="111" coveredelements="53" complexity="0" loc="69" ncloc="69" packages="1" files="3" classes="3"/>
     <file name="Codegen.ts" path="/home/runner/work/codegen/codegen/src/Codegen.ts">
       <metrics statements="64" coveredstatements="29" conditionals="15" coveredconditionals="5" methods="25" coveredmethods="12"/>
